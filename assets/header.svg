@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0f1b33"/>
+      <stop offset="1" stop-color="#13254a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#2a4f8f" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2a4f8f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#9ece6a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" fill="#5b6f96">
+      <text x="48" y="58"><tspan fill="#7aa2f7">class</tspan> <tspan fill="#e0af68">Vinicius</tspan>(Developer):</text>
+      <text x="72" y="82">stack = [<tspan fill="#9ece6a">"Java"</tspan>, <tspan fill="#9ece6a">"Python"</tspan>, <tspan fill="#9ece6a">"React"</tspan>]</text>
+      <text x="72" y="106">modo = <tspan fill="#9ece6a">"remoto"</tspan></text>
+    </g>
+
+    <g font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" text-anchor="end">
+      <rect x="848" y="44" width="304" height="34" rx="17" fill="none" stroke="#9ece6a" stroke-opacity="0.55" stroke-width="1.5"/>
+      <circle cx="884" cy="61" r="5" fill="#9ece6a"/>
+      <text x="1136" y="67" font-size="15" font-weight="600" fill="#9ece6a">Aberto a vagas remotas · Júnior</text>
+
+      <text x="1152" y="140" font-size="52" font-weight="700" fill="#ffffff">Vinicius Paiva</text>
+      <text x="1152" y="186" font-size="28" font-weight="600" fill="#cdd8f2">Desenvolvedor <tspan fill="#7aa2f7">Full Stack</tspan></text>
+      <text x="1152" y="226" font-size="16" fill="#8ea2c8">Java · Spring Boot  |  Python · Django · FastAPI  |  React · Next.js  |  PostgreSQL</text>
+      <text x="1152" y="256" font-size="14" fill="#8ea2c8">Bacharel em Ciência da Computação · UESPI · Teresina, PI</text>
+    </g>
+
+    <rect x="0" y="294" width="1200" height="6" fill="url(#bar)"/>
+  </g>
+</svg>
